@@ -2,9 +2,9 @@
 
 Deep Learning final project by **Kareem**.
 
-- **Live app:** _add your Streamlit link here_
+- **Live app:**(https://catsvsdogs-xc8daqgajbkzyinrymchn6.streamlit.app/)
 - **Video explanation:** _add your video link here_
-- **Main Epsilon AI repository:** _add the link given by your instructor_
+- **Main Epsilon AI repository:**(https://catsvsdogs-xc8daqgajbkzyinrymchn6.streamlit.app/)
 
 ## Proposal
 **Problem.** Automatically classify a pet photo as a cat or a dog, for example to tag photos on animal-shelter
