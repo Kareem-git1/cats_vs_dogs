@@ -1,0 +1,11 @@
+{
+  "image_size": 128,
+  "color_mode": "RGB",
+  "class_names": [
+    "Cat",
+    "Dog"
+  ],
+  "threshold": 0.5,
+  "normalization": "included inside the model (Rescaling layer)",
+  "selected_model": "F1 fine-tuned"
+}
